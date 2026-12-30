@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Dify 2026 logo" width="96"></p>
 <h1 align="center">Dify 2026</h1>
 <p align="center">Open source visual platform for building AI agents, RAG pipelines and chat apps on your own machine</p>
+<p align="center"><b>Dify 2026 1.21.1 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-1.21.1-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -21,37 +24,36 @@ On Windows, Dify runs through Docker Desktop and WSL 2 rather than as a native i
 
 ## Screenshots
 
-![Dify workflow editor showing a test run panel, a node picker with logic, transform and tool nodes, and an LLM node open on the canvas](screenshots/dify_workflow_editor.jpg)
+![Dify workflow editor showing a test run panel, a node picker with logic, transform and tool nodes, and an LLM node open on the canvas](screenshots/dify-2026-2.jpg)
 
-![Dify agent editor with instructions, destination and budget variables, a knowledge section and a tool list including Google, Selenium, Bing and DuckDuckGo search](screenshots/dify_agent_editor.jpg)
+![Dify agent editor with instructions, destination and budget variables, a knowledge section and a tool list including Google, Selenium, Bing and DuckDuckGo search](screenshots/dify-2026-1.jpg)
 
 <p align="center">
   <a href="https://software-expert.cc/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Visual workflow and Chatflow editor:** Drag nodes onto a canvas for LLM calls, knowledge retrieval, question classification, code, HTTP requests, loops, iterations, variable aggregation and human input. Connect them into a directed graph, test with the Test Run panel and read per-node timing and token counts. Chatflows keep message history; Workflows run as one-shot automations.
-
 - **Point and Talk canvas editing:** New in 1.21.1. Select the sparkles icon in a Workflow or Chatflow, click a node or an empty spot, then type a request or hold to speak one. Dify rewrites prompts or connects two steps directly in the draft, and every change supports Undo. The feature has its own WORKFLOW_POINT_AND_TALK_ENABLED switch.
-
 - **Knowledge pipeline and RAG:** Create a knowledge base from uploads or web pages, choose how text is extracted and chunked, pick an embedding model and a vector store, then test which passages a query returns before wiring it into an app. In 1.21.1 text queries keep attached images through multimodal reranking and summary-only matches can return their bound images.
-
 - **Agents with tools and MCP:** Agent nodes take instructions, variables and knowledge, then call tools from the Marketplace, an MCP server or your own API. Dify MCP servers share an OAuth sign-in flow in 1.21.1 with read-only or read-write scope for the current workspace or all workspaces you belong to. Agents can run commands and work with files in a sandbox.
-
 - **Plugins, Marketplace and model support:** Models from OpenAI, Anthropic, Gemini, DeepSeek, Mistral, Qwen, Llama and many others are configured as providers, and local servers such as Ollama, Xinference, GPUStack and LocalAI work through the same interface. Models, tools, agent strategies and extensions install from the Marketplace as plugins, and installing from a Marketplace link or GitHub now detects an existing install and updates it.
-
 - **Claude Code and Codex connector:** A beta plugin in 1.21.1 connects a local Claude Code or Codex session to a self-hosted workspace. Describe a Workflow or Chatflow, review the proposed app, test the draft and approve publication. Setup installs the matching difyctl and signs in through the browser.
-
 - **Publishing, API and monitoring:** Every app can be published as a web page, an embeddable chat widget or a documented REST API. The OpenAPI service exposes published runs, annotations and files, with rate limits returned as 429 and upload limits in 413 errors. Logs, token usage and annotations sit in the same console.
-
 - **Triggers and scheduled automation:** Webhooks, schedules and third-party trigger providers start workflows without a user clicking anything. In 1.21.1 trigger subscriptions can be inspected and managed through /openapi/v1, and manual or API-key subscriptions return an endpoint URL on creation.
-
 - **Studio speed and UI work in 1.21.1:** Navigation starts loading page data alongside route code, Studio and Agents show cached lists right away, and the main stylesheet dropped from 315 KB to 192 KB gzipped. There is a full-screen image viewer with zoom, copy and download for chat attachments and log images.
-
 - **Self-hosting with bundled services:** The docker directory ships a Compose stack with PostgreSQL, Redis, Weaviate, nginx, the api, worker, web and plugin daemon. Copy .env.example to .env, generate DIFY_AGENT_LOCAL_SANDBOX_AUTH_TOKEN and start it. External MySQL, PostgreSQL and other vector stores are supported by editing the compose files.
 
-## How it works
+## What's new in 1.21.1
+
+- **Visual workflow and Chatflow editor**
+- **Point and Talk canvas editing**
+- **Knowledge pipeline and RAG**
+- **Agents with tools and MCP**
+
+## How to install
 
 1. Install Docker Desktop for Windows with the WSL 2 backend, enable WSL 2 if it is not already on, and open a WSL shell. The official docs say to keep the source code and container data in the Linux filesystem rather than under Windows paths, which avoids slow bind mounts and permission problems.
 2. Check the Compose version in that shell with docker compose version and make sure it is 2.35.0 or newer. The root .env overrides in this release depend on it. Confirm the Docker daemon is running before continuing.
@@ -161,6 +163,14 @@ Only after hardening. Replace the bundled credentials with the security template
 
 </details>
 
+<details>
+<summary>Where can I download Dify 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Dify 2026 1.21.1 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: dify 2026 free download, dify 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -168,6 +178,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
