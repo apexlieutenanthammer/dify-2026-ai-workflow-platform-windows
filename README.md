@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Dify is an open source platform for building LLM applications without writing the plumbing yourself. The core is a visual editor: you drop nodes on a canvas for model calls, knowledge retrieval, branching, code runs, HTTP requests and human review, then publish the result as a chat app, a workflow or a REST API endpoint. The project lives at github.com/langgenius/dify, has about 163,000 stars, and the Community Edition is at version 1.21.1, released on 25 December 2026.
@@ -29,7 +29,7 @@ On Windows, Dify runs through Docker Desktop and WSL 2 rather than as a native i
 ![Dify agent editor with instructions, destination and budget variables, a knowledge section and a tool list including Google, Selenium, Bing and DuckDuckGo search](screenshots/dify-2026-1.jpg)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -176,7 +176,7 @@ Use the download button on this page — it opens the Dify 2026 1.21.1 offline i
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_dify-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
